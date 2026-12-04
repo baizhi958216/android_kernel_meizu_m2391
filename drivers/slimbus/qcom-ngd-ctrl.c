@@ -1065,6 +1065,16 @@ static int qcom_slim_calc_coef(struct slim_stream_runtime *rt, int *exp)
 	return coef;
 }
 
+static u8 qcom_slim_ngd_proto(enum slim_transport_protocol prot)
+{
+	/*
+	 * Qualcomm's ADSP SLIM_USR_MC_DEF_ACT_CHAN satellite protocol reserves
+	 * value 1 (legacy SLIM_ISO), shifting PUSH/PULL and higher protocols
+	 * up by one relative to MIPI SLIMbus Table 47.
+	 */
+	return prot == SLIM_PROTO_ISO ? 0 : prot + 1;
+}
+
 static int qcom_slim_ngd_enable_stream(struct slim_stream_runtime *rt)
 {
 	struct slim_device *sdev = rt->dev;
@@ -1093,6 +1103,7 @@ static int qcom_slim_ngd_enable_stream(struct slim_stream_runtime *rt)
 
 		if (txn.msg->num_bytes == 0) {
 			int exp = 0, coef = 0;
+			u8 prrate = port->ch.prrate;
 
 			wbuf[txn.msg->num_bytes++] = sdev->laddr;
 			wbuf[txn.msg->num_bytes] = rt->bps >> 2 |
@@ -1111,14 +1122,12 @@ static int qcom_slim_ngd_enable_stream(struct slim_stream_runtime *rt)
 				wbuf[txn.msg->num_bytes] |= BIT(5);
 
 			txn.msg->num_bytes++;
-			wbuf[txn.msg->num_bytes++] = exp << 4 | rt->prot;
+			wbuf[txn.msg->num_bytes++] = exp << 4 |
+						     qcom_slim_ngd_proto(rt->prot);
 
-			if (rt->prot == SLIM_PROTO_ISO)
-				wbuf[txn.msg->num_bytes++] =
-						port->ch.prrate |
-						SLIM_CHANNEL_CONTENT_FL;
-			else
-				wbuf[txn.msg->num_bytes++] =  port->ch.prrate;
+			if (rt->prot == SLIM_PROTO_ISO || prrate)
+				prrate |= SLIM_CHANNEL_CONTENT_FL;
+			wbuf[txn.msg->num_bytes++] = prrate;
 
 			/* Filled once the reply context has been registered. */
 			wbuf[txn.msg->num_bytes++] = 0;
