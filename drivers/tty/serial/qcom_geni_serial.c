@@ -916,6 +916,7 @@ static void qcom_geni_serial_stop_rx_dma(struct uart_port *uport)
 	if (done) {
 		writel(RX_EOT | RX_DMA_DONE,
 				uport->membase + SE_DMA_RX_IRQ_CLR);
+		writel(S_CMD_CANCEL_EN, uport->membase + SE_GENI_S_IRQ_CLEAR);
 	} else {
 		qcom_geni_serial_abort_rx(uport);
 
@@ -924,6 +925,7 @@ static void qcom_geni_serial_stop_rx_dma(struct uart_port *uport)
 				RX_RESET_DONE, true);
 		writel(RX_RESET_DONE | RX_DMA_DONE,
 				uport->membase + SE_DMA_RX_IRQ_CLR);
+		writel(S_CMD_CANCEL_EN, uport->membase + SE_GENI_S_IRQ_CLEAR);
 	}
 
 	if (port->rx_dma_addr) {
@@ -1150,8 +1152,10 @@ static irqreturn_t qcom_geni_serial_isr(int isr, void *dev)
 		return IRQ_NONE;
 
 	uart_port_lock(uport);
-	if (qcom_geni_serial_asleep(uport))
-		goto out_unlock;
+	if (qcom_geni_serial_asleep(uport)) {
+		uart_port_unlock(uport);
+		return IRQ_NONE;
+	}
 
 	m_irq_status = readl(uport->membase + SE_GENI_M_IRQ_STATUS);
 	s_irq_status = readl(uport->membase + SE_GENI_S_IRQ_STATUS);
@@ -1864,6 +1868,7 @@ static int qcom_geni_serial_runtime_suspend(struct device *dev)
 		return 0;
 
 	if (opened) {
+		disable_irq(uport->irq);
 		uart_port_lock_irq(uport);
 		/* Block the peer while we drain RX DMA and arm its GPIO wake. */
 		writel(UART_MANUAL_RFR_EN | UART_RFR_NOT_READY,
@@ -1871,15 +1876,23 @@ static int qcom_geni_serial_runtime_suspend(struct device *dev)
 		if (qcom_geni_serial_busy(port)) {
 			qcom_geni_serial_set_mctrl(uport, uport->mctrl);
 			uart_port_unlock_irq(uport);
+			enable_irq(uport->irq);
 			pm_runtime_mark_last_busy(dev);
 			return -EBUSY;
 		}
 		qcom_geni_serial_stop_rx_dma(uport);
+		writel(readl(uport->membase + SE_GENI_M_IRQ_STATUS),
+		       uport->membase + SE_GENI_M_IRQ_CLEAR);
+		writel(readl(uport->membase + SE_GENI_S_IRQ_STATUS),
+		       uport->membase + SE_GENI_S_IRQ_CLEAR);
+		writel(readl(uport->membase + SE_DMA_TX_IRQ_STAT),
+		       uport->membase + SE_DMA_TX_IRQ_CLR);
+		writel(readl(uport->membase + SE_DMA_RX_IRQ_STAT),
+		       uport->membase + SE_DMA_RX_IRQ_CLR);
 		qcom_geni_serial_set_mctrl(uport, uport->mctrl);
 		port->wait_wake_byte = !!port->wake_byte;
 		WRITE_ONCE(port->clocks_on, false);
 		uart_port_unlock_irq(uport);
-		disable_irq(uport->irq);
 	} else {
 		WRITE_ONCE(port->clocks_on, false);
 	}
