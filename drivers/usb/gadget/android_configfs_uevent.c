@@ -246,7 +246,7 @@ static void __android_set_connected(struct android_uevent_opts *opts,
 
 	spin_lock_irqsave(&opts_lock, flags);
 	// Don't send the uevent if connected state is not changed
-	if (opts->connected != connected) {
+	if (opts->dev && opts->connected != connected) {
 		opts->connected = connected;
 		/* Defer userspace notifications until the suspend freezer thaws. */
 		queue_work(system_freezable_wq, &opts->work);
@@ -261,7 +261,7 @@ static void __android_set_configured(struct android_uevent_opts *opts,
 
 	spin_lock_irqsave(&opts_lock, flags);
 	// Don't send the uevent if configure state is not changed
-	if (opts->configured != configured) {
+	if (opts->dev && opts->configured != configured) {
 		opts->configured = configured;
 		queue_work(system_freezable_wq, &opts->work);
 	}
