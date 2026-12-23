@@ -11785,6 +11785,7 @@
 			#size-cells = <0x00>;
 			depends-on-supply = <0xcf>;
 			depends-on2-supply = <0xd0>;
+			status = "disabled";
 			phandle = <0x3c8>;
 
 			qcom,pmk8550-debug@0 {
@@ -12549,6 +12550,7 @@
 			coresight-name = "coresight-tpdm-swao-prio-0";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x3db>;
 
 			out-ports {
@@ -12572,6 +12574,7 @@
 			coresight-name = "coresight-tpdm-swao-prio-1";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x3dc>;
 
 			out-ports {
@@ -12595,6 +12598,7 @@
 			coresight-name = "coresight-tpdm-swao-prio-2";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x3dd>;
 
 			out-ports {
@@ -12618,6 +12622,7 @@
 			coresight-name = "coresight-tpdm-swao-prio-3";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x3de>;
 
 			out-ports {
@@ -12641,6 +12646,7 @@
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
 			atid = <0x4e>;
+			status = "disabled";
 			phandle = <0x3df>;
 
 			out-ports {
@@ -12664,6 +12670,7 @@
 			atid = <0x4e>;
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x13b>;
 
 			out-ports {
@@ -12687,6 +12694,7 @@
 			coresight-name = "coresight-tpdm-ddr-ch13";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x13d>;
 
 			out-ports {
@@ -12758,6 +12766,7 @@
 			coresight-name = "coresight-tpdm-video";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x153>;
 
 			out-ports {
@@ -12781,6 +12790,7 @@
 			coresight-name = "coresight-tpdm-mdss";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x155>;
 
 			out-ports {
@@ -12804,6 +12814,7 @@
 			coresight-name = "coresight-tpdm-mm";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x157>;
 
 			out-ports {
@@ -12827,6 +12838,7 @@
 			coresight-name = "coresight-tpdm-rdpm";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x159>;
 
 			out-ports {
@@ -12850,6 +12862,7 @@
 			coresight-name = "coresight-tpdm-rdpm-mx";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x15b>;
 
 			out-ports {
@@ -12873,6 +12886,7 @@
 			atid = <0x4e>;
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x149>;
 
 			out-ports {
@@ -12915,6 +12929,7 @@
 			atid = <0x4e>;
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x123>;
 
 			out-ports {
@@ -12938,6 +12953,7 @@
 			atid = <0x4e>;
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x3e0>;
 
 			out-ports {
@@ -12961,6 +12977,7 @@
 			coresight-name = "coresight-tpdm-qm";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x3e1>;
 
 			out-ports {
@@ -12984,6 +13001,7 @@
 			coresight-name = "coresight-tpdm-gcc";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x3e2>;
 
 			out-ports {
@@ -13055,6 +13073,7 @@
 			coresight-name = "coresight-tpdm-dlct";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x3e5>;
 
 			out-ports {
@@ -13078,6 +13097,7 @@
 			coresight-name = "coresight-tpdm-ipcc";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x3e6>;
 
 			out-ports {
@@ -13101,6 +13121,7 @@
 			coresight-name = "coresight-tpdm-swao-1";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x3e7>;
 
 			out-ports {
@@ -13143,6 +13164,7 @@
 			coresight-name = "coresight-tpdm-spdm";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x3e9>;
 
 			out-ports {
@@ -13166,6 +13188,7 @@
 			coresight-name = "coresight-stm";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x3ea>;
 
 			out-ports {
@@ -13190,6 +13213,7 @@
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
 			qcom,hw-enable-check;
+			status = "disabled";
 			phandle = <0x3eb>;
 
 			out-ports {
@@ -13320,6 +13344,7 @@
 			coresight-name = "coresight-tpdm-dl-south";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x3f0>;
 
 			out-ports {
@@ -13343,6 +13368,7 @@
 			coresight-name = "coresight-tpdm-dl-north";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x3f1>;
 
 			out-ports {
@@ -13366,6 +13392,7 @@
 			coresight-name = "coresight-tpdm-llm-silver";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x3f2>;
 
 			out-ports {
@@ -13389,6 +13416,7 @@
 			coresight-name = "coresight-tpdm-llm-gold";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x3f3>;
 
 			out-ports {
@@ -13412,6 +13440,7 @@
 			coresight-name = "coresight-tpdm-apss-llm";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x3f4>;
 
 			out-ports {
@@ -13435,6 +13464,7 @@
 			coresight-name = "coresight-tpdm-actpm";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x3f5>;
 
 			out-ports {
@@ -13458,6 +13488,7 @@
 			coresight-name = "coresight-tpdm-apss";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x3f6>;
 
 			out-ports {
@@ -13481,6 +13512,7 @@
 			coresight-name = "coresight-tpdm-modem-0";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x3f7>;
 
 			out-ports {
@@ -13680,6 +13712,7 @@
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
 			qcom,hw-enable-check;
+			status = "disabled";
 			phandle = <0x3fe>;
 
 			out-ports {
@@ -13722,6 +13755,7 @@
 			coresight-name = "coresight-tpdm-llcc-0";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x400>;
 
 			out-ports {
@@ -13745,6 +13779,7 @@
 			coresight-name = "coresight-tpdm-llcc-1";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x401>;
 
 			out-ports {
@@ -13768,6 +13803,7 @@
 			coresight-name = "coresight-tpdm-llcc-2";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x402>;
 
 			out-ports {
@@ -13791,6 +13827,7 @@
 			coresight-name = "coresight-tpdm-llcc-3";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x403>;
 
 			out-ports {
@@ -13815,6 +13852,7 @@
 			coresight-name = "coresight-tpda-ddr-llcc";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x404>;
 
 			in-ports {
@@ -14035,6 +14073,7 @@
 			coresight-name = "coresight-funnel-gfx_dl";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x409>;
 
 			in-ports {
@@ -14093,6 +14132,7 @@
 			coresight-name = "coresight-funnel-video";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x40a>;
 
 			in-ports {
@@ -14126,6 +14166,7 @@
 			coresight-name = "coresight-funnel-multimedia";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x40b>;
 
 			in-ports {
@@ -14180,6 +14221,7 @@
 			coresight-name = "coresight-funnel-lpass";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x40c>;
 
 			in-ports {
@@ -14213,6 +14255,7 @@
 			coresight-name = "coresight-funnel-ddr_ch02";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x40d>;
 
 			in-ports {
@@ -14246,6 +14289,7 @@
 			coresight-name = "coresight-funnel-ddr_ch13";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x40e>;
 
 			in-ports {
@@ -14298,6 +14342,7 @@
 			coresight-name = "coresight-funnel-ddr_dl1";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x410>;
 
 			in-ports {
@@ -14346,6 +14391,7 @@
 			coresight-name = "coresight-funnel-ddr_dl0";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x411>;
 
 			in-ports {
@@ -14500,6 +14546,7 @@
 			coresight-name = "coresight-funnel-turing";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x413>;
 
 			in-ports {
@@ -14611,6 +14658,7 @@
 			coresight-name = "coresight-funnel-dl_west";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x415>;
 
 			in-ports {
@@ -14712,6 +14760,7 @@
 			coresight-name = "coresight-tpda-dl_south";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x416>;
 
 			in-ports {
@@ -14766,6 +14815,7 @@
 			coresight-name = "coresight-funnel-dl_south";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x417>;
 
 			in-ports {
@@ -14801,6 +14851,7 @@
 			coresight-name = "coresight-tpda-tmess";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x418>;
 
 			in-ports {
@@ -14855,6 +14906,7 @@
 			coresight-name = "coresight-funnel-tmess";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x419>;
 
 			in-ports {
@@ -14891,6 +14943,7 @@
 			coresight-name = "coresight-tpda-dl_north";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x41a>;
 
 			in-ports {
@@ -14936,6 +14989,7 @@
 			coresight-name = "coresight-funnel-dl_north";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x41b>;
 
 			in-ports {
@@ -14993,6 +15047,7 @@
 			coresight-name = "coresight-tpda-modem";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x41c>;
 
 			in-ports {
@@ -15039,6 +15094,7 @@
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
 			qcom,duplicate-funnel;
+			status = "disabled";
 			phandle = <0x41d>;
 
 			in-ports {
@@ -15075,6 +15131,7 @@
 			coresight-name = "coresight-funnel-modem_q6";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x41e>;
 
 			in-ports {
@@ -15120,6 +15177,7 @@
 			coresight-name = "coresight-funnel-modem";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x41f>;
 
 			in-ports {
@@ -15177,6 +15235,7 @@
 			coresight-name = "coresight-tpda-apss";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x420>;
 
 			in-ports {
@@ -15249,6 +15308,7 @@
 			coresight-name = "coresight-funnel-apss";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x421>;
 
 			in-ports {
@@ -15297,6 +15357,7 @@
 			coresight-name = "coresight-tpda-dl_center";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x422>;
 
 			in-ports {
@@ -15504,6 +15565,7 @@
 			coresight-name = "coresight-funnel-dl_center";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x423>;
 
 			in-ports {
@@ -15568,6 +15630,7 @@
 			coresight-name = "coresight-tpda-qdss";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x424>;
 
 			in-ports {
@@ -15613,6 +15676,7 @@
 			coresight-name = "coresight-funnel-in0";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x425>;
 
 			in-ports {
@@ -15667,6 +15731,7 @@
 			coresight-name = "coresight-funnel-in1";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x426>;
 
 			in-ports {
@@ -15739,6 +15804,7 @@
 			coresight-name = "coresight-funnel-qdss";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x427>;
 
 			in-ports {
@@ -15787,6 +15853,7 @@
 			qcom,dsb-elem-size = <0x04 0x20>;
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x428>;
 
 			in-ports {
@@ -15859,6 +15926,7 @@
 			coresight-name = "coresight-funnel-aoss";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x429>;
 
 			in-ports {
@@ -15940,6 +16008,7 @@
 			coresight-name = "coresight-tmc-etf";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x42b>;
 
 			in-ports {
@@ -15974,6 +16043,7 @@
 			qcom,replicator-loses-context;
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x42c>;
 
 			in-ports {
@@ -16018,6 +16088,7 @@
 			coresight-name = "coresight-replicator_qdss";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x42d>;
 
 			in-ports {
@@ -16053,6 +16124,7 @@
 			coresight-name = "coresight-replicator_etr";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x42e>;
 
 			in-ports {
@@ -16112,6 +16184,7 @@
 			arm,scatter-gather;
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x42f>;
 
 			in-ports {
@@ -16146,6 +16219,7 @@
 			arm,scatter-gather;
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x430>;
 
 			in-ports {
@@ -16182,6 +16256,7 @@
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
 			qcom,blk-size = <0x01>;
+			status = "disabled";
 			phandle = <0x431>;
 		};
 
@@ -16196,6 +16271,7 @@
 			qcom,cti-gpio-trigout = <0x10>;
 			pinctrl-names = "cti-trigout-pctrl";
 			pinctrl-0 = <0x1c7>;
+			status = "disabled";
 			phandle = <0x432>;
 		};
 
@@ -16207,6 +16283,7 @@
 			qcom,extended_cti;
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x433>;
 		};
 
@@ -16218,6 +16295,7 @@
 			qcom,extended_cti;
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x434>;
 		};
 
@@ -16229,6 +16307,7 @@
 			qcom,extended_cti;
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x435>;
 		};
 
@@ -16240,6 +16319,7 @@
 			qcom,extended_cti;
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x436>;
 		};
 
@@ -16251,6 +16331,7 @@
 			qcom,extended_cti;
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x437>;
 		};
 
@@ -16262,6 +16343,7 @@
 			qcom,extended_cti;
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x438>;
 		};
 
@@ -16307,6 +16389,7 @@
 			qcom,extended_cti;
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x43c>;
 		};
 
@@ -16318,6 +16401,7 @@
 			qcom,extended_cti;
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x43d>;
 		};
 
@@ -16329,6 +16413,7 @@
 			qcom,extended_cti;
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x43e>;
 		};
 
@@ -16339,6 +16424,7 @@
 			coresight-name = "coresight-cti-turing_q6_cti";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x43f>;
 		};
 
@@ -16350,6 +16436,7 @@
 			qcom,extended_cti;
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x440>;
 		};
 
@@ -16373,6 +16460,7 @@
 			qcom,extended_cti;
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x442>;
 		};
 
@@ -16438,6 +16526,7 @@
 			coresight-name = "coresight-cti-apss_cti0";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x448>;
 		};
 
@@ -16448,6 +16537,7 @@
 			coresight-name = "coresight-cti-apss_cti1";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x449>;
 		};
 
@@ -16458,6 +16548,7 @@
 			coresight-name = "coresight-cti-apss_cti2";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x44a>;
 		};
 
@@ -16502,6 +16593,7 @@
 			coresight-name = "coresight-cti-mss_q6_cti";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x44e>;
 		};
 
@@ -16592,6 +16684,7 @@
 			qcom,extended_cti;
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x456>;
 		};
 
@@ -16603,6 +16696,7 @@
 			qcom,extended_cti;
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x457>;
 		};
 
@@ -16624,6 +16718,7 @@
 			coresight-name = "coresight-cti-cpu0";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x459>;
 
 			trig-conns {
@@ -16652,6 +16747,7 @@
 			coresight-name = "coresight-cti-cpu1";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x45b>;
 
 			trig-conns {
@@ -16668,6 +16764,7 @@
 			coresight-name = "coresight-cti-cpu2";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x45c>;
 
 			trig-conns {
@@ -16684,6 +16781,7 @@
 			coresight-name = "coresight-cti-cpu3";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x45d>;
 
 			trig-conns {
@@ -16700,6 +16798,7 @@
 			coresight-name = "coresight-cti-cpu4";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x45e>;
 
 			trig-conns {
@@ -16716,6 +16815,7 @@
 			coresight-name = "coresight-cti-cpu5";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x45f>;
 
 			trig-conns {
@@ -16732,6 +16832,7 @@
 			coresight-name = "coresight-cti-cpu6";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x460>;
 
 			trig-conns {
@@ -16748,6 +16849,7 @@
 			coresight-name = "coresight-cti-cpu7";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x461>;
 
 			trig-conns {
@@ -16769,6 +16871,7 @@
 			coresight-name = "coresight-tgu-ipcb";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x462>;
 		};
 
@@ -17037,6 +17140,7 @@
 			coresight-name = "coresight-tgu-spmi0";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x463>;
 		};
 
@@ -17052,6 +17156,7 @@
 			coresight-name = "coresight-tgu-spmi1";
 			clocks = <0x43>;
 			clock-names = "apb_pclk";
+			status = "disabled";
 			phandle = <0x464>;
 		};
 
@@ -22191,6 +22296,8 @@
 
 		ipa_hw: qcom,ipa@3e00000 {
 			phandle = <0x58c>;
+			mboxes = <0x63 0x00>;
+			mbox-names = "aop";
 			qcom,scaling-exceptions;
 			qcom,throughput-threshold = <0x7d0 0xfa0 0x1f40>;
 			qcom,bus-vector-names = "MIN", "SVS2", "SVS", "NOMINAL", "TURBO";
