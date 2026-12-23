@@ -210,6 +210,7 @@ static ssize_t spss_debug_reg_show(struct device *dev,
 		char *buf)
 {
 	int ret = 0;
+	bool spu_powered;
 	void __iomem *spss_debug_reg = NULL;
 	void __iomem *spss_debug_reg1 = NULL;
 	void __iomem *spss_debug_reg3 = NULL;
@@ -219,6 +220,20 @@ static ssize_t spss_debug_reg_show(struct device *dev,
 		pr_err("invalid param.\n");
 		return -EINVAL;
 	}
+
+	if (firmware_type == SPSS_FW_TYPE_PROD ||
+	    firmware_type == SPSS_FW_TYPE_NONE)
+		return -EPERM;
+
+	if (!spss_debug_reg_addr || !spss_debug_reg_addr1 ||
+	    !spss_debug_reg_addr3)
+		return -ENODEV;
+
+	mutex_lock(&event_lock);
+	spu_powered = spss_events_signaled[SPSS_EVENT_ID_SPU_POWER_UP];
+	mutex_unlock(&event_lock);
+	if (!spu_powered)
+		return -EIO;
 
 	pr_debug("spss_debug_reg_addr [0x%x].\n", spss_debug_reg_addr);
 	pr_debug("spss_debug_reg_addr1 [0x%x].\n", spss_debug_reg_addr1);
